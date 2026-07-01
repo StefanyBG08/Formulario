@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Canciones</title>
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+
+<div class="contenedor">
+
+    <h1>Registro de Canciones</h1>
+
+    <form id="formCanciones">
+
+        <div class="grupo">
+            <label>Nombre del usuario</label>
+            <input type="text" id="nombre">
+            <small class="error"></small>
+        </div>
+
+        <div class="grupo">
+            <label>Nombre de la cancion</label>
+            <input type="text" id="cancion">
+            <small class="error"></small>
+        </div>
+
+        <div class="grupo">
+            <label>Nombre del Artista(s)</label>
+            <input type="text" id="artista">
+            <small class="error"></small>
+        </div>
+
+        <div class="grupo">
+            <label>Genero musical</label>
+
+            <select id="genero">
+                <option value="">Seleccione el Genero...</option>
+                <option>Pop</option>
+                <option>Rock</option>
+                <option>Reggaetón</option>
+                <option>Electrónica</option>
+                <option>Regional Mexicano</option>
+                <option>Rap</option>
+                <option>Otro</option>
+            </select>
+
+            <small class="error"></small>
+        </div>
+
+        <div class="grupo">
+            <label>¿Como conociste la cancion?</label>
+
+            <div class="radio">
+                <label><input type="radio" name="origen" value="Redes Sociales"> Redes Sociales</label>
+                <label><input type="radio" name="origen" value="Recomendación"> Recomendacion</label>
+                <label><input type="radio" name="origen" value="Radio"> Radio</label>
+                <label><input type="radio" name="origen" value="Radio"> Por que me gusta el artista</label>
+            </div>
+            <small class="error" id="errorRadio"></small>
+            <small class="error"></small>
+        </div>
+
+        <div class="grupo">
+            <label>¿Por que te gusta?</label>
+            <textarea id="comentario" rows="4"></textarea>
+            <small class="error"></small>
+        </div>
+
+        <div class="grupo checkbox">
+            <label>
+                <input type="checkbox" id="terminos">
+                Acepto guardar la informacion
+            </label>
+            <small class="error" id="errorCheck"></small>
+        </div>
+
+        <button type="submit">Guardar Los Datos</button>
+
+    </form>
+
+    <hr>
+
+    <h2>Registros</h2>
+
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>Usuario</th>
+                <th>Cancion</th>
+                <th>Artista</th>
+                <th>Genero</th>
+                <th>Origen</th>
+                <th>Comentario</th>
+            </tr>
+
+        </thead>
+
+        <tbody id="tablaDatos">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<script src="./JS/script.js"></script>
+
+</body>
+</html>
